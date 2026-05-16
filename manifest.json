@@ -1,0 +1,8 @@
+{
+  "name": "assets-sfx-voice",
+  "description": "Game voiceover and vocal sound effects (callouts, grunts, dialogue)",
+  "version": "0.1.0",
+  "category": "sfx",
+  "theme": "voice",
+  "assets": []
+}
