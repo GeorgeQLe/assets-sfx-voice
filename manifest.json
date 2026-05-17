@@ -4,5 +4,2283 @@
   "version": "0.1.0",
   "category": "sfx",
   "theme": "voice",
-  "assets": []
+  "totalAssets": 142,
+  "sources": [
+    "Kenney Voiceover Pack Fighter",
+    "Kenney Voiceover Pack"
+  ],
+  "assets": [
+    {
+      "id": "kenney-voiceover-pack/Preview (Female)",
+      "name": "Preview (Female)",
+      "path": "assets/kenney/voiceover-pack/Preview (Female).ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/Preview (Male)",
+      "name": "Preview (Male)",
+      "path": "assets/kenney/voiceover-pack/Preview (Male).ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/Preview",
+      "name": "Preview",
+      "path": "assets/kenney/voiceover-pack/Preview.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/1",
+      "name": "1",
+      "path": "assets/kenney/voiceover-pack/Male/1.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/10",
+      "name": "10",
+      "path": "assets/kenney/voiceover-pack/Male/10.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/2",
+      "name": "2",
+      "path": "assets/kenney/voiceover-pack/Male/2.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/3",
+      "name": "3",
+      "path": "assets/kenney/voiceover-pack/Male/3.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/4",
+      "name": "4",
+      "path": "assets/kenney/voiceover-pack/Male/4.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/5",
+      "name": "5",
+      "path": "assets/kenney/voiceover-pack/Male/5.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/6",
+      "name": "6",
+      "path": "assets/kenney/voiceover-pack/Male/6.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/7",
+      "name": "7",
+      "path": "assets/kenney/voiceover-pack/Male/7.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/8",
+      "name": "8",
+      "path": "assets/kenney/voiceover-pack/Male/8.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/9",
+      "name": "9",
+      "path": "assets/kenney/voiceover-pack/Male/9.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/congratulations",
+      "name": "Congratulations",
+      "path": "assets/kenney/voiceover-pack/Male/congratulations.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/correct",
+      "name": "Correct",
+      "path": "assets/kenney/voiceover-pack/Male/correct.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/final_round",
+      "name": "Final Round",
+      "path": "assets/kenney/voiceover-pack/Male/final_round.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/game_over",
+      "name": "Game Over",
+      "path": "assets/kenney/voiceover-pack/Male/game_over.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/go",
+      "name": "Go",
+      "path": "assets/kenney/voiceover-pack/Male/go.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/hold",
+      "name": "Hold",
+      "path": "assets/kenney/voiceover-pack/Male/hold.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/hurry_up",
+      "name": "Hurry Up",
+      "path": "assets/kenney/voiceover-pack/Male/hurry_up.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/its_a_tie",
+      "name": "Its A Tie",
+      "path": "assets/kenney/voiceover-pack/Male/its_a_tie.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/level",
+      "name": "Level",
+      "path": "assets/kenney/voiceover-pack/Male/level.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/level_up",
+      "name": "Level Up",
+      "path": "assets/kenney/voiceover-pack/Male/level_up.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/mission_completed",
+      "name": "Mission Completed",
+      "path": "assets/kenney/voiceover-pack/Male/mission_completed.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/mission_failed",
+      "name": "Mission Failed",
+      "path": "assets/kenney/voiceover-pack/Male/mission_failed.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/new_highscore",
+      "name": "New Highscore",
+      "path": "assets/kenney/voiceover-pack/Male/new_highscore.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/objective_achieved",
+      "name": "Objective Achieved",
+      "path": "assets/kenney/voiceover-pack/Male/objective_achieved.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/power_up",
+      "name": "Power Up",
+      "path": "assets/kenney/voiceover-pack/Male/power_up.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/ready",
+      "name": "Ready",
+      "path": "assets/kenney/voiceover-pack/Male/ready.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/round",
+      "name": "Round",
+      "path": "assets/kenney/voiceover-pack/Male/round.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/set",
+      "name": "Set",
+      "path": "assets/kenney/voiceover-pack/Male/set.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/time_over",
+      "name": "Time Over",
+      "path": "assets/kenney/voiceover-pack/Male/time_over.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_call_for_backup",
+      "name": "War Call For Backup",
+      "path": "assets/kenney/voiceover-pack/Male/war_call_for_backup.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_cover_me",
+      "name": "War Cover Me",
+      "path": "assets/kenney/voiceover-pack/Male/war_cover_me.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_fire_in_the_hole",
+      "name": "War Fire In The Hole",
+      "path": "assets/kenney/voiceover-pack/Male/war_fire_in_the_hole.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_get_down",
+      "name": "War Get Down",
+      "path": "assets/kenney/voiceover-pack/Male/war_get_down.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_go_go_go",
+      "name": "War Go Go Go",
+      "path": "assets/kenney/voiceover-pack/Male/war_go_go_go.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_look_out",
+      "name": "War Look Out",
+      "path": "assets/kenney/voiceover-pack/Male/war_look_out.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_medic",
+      "name": "War Medic",
+      "path": "assets/kenney/voiceover-pack/Male/war_medic.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_reloading",
+      "name": "War Reloading",
+      "path": "assets/kenney/voiceover-pack/Male/war_reloading.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_rpg",
+      "name": "War Rpg",
+      "path": "assets/kenney/voiceover-pack/Male/war_rpg.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_sniper",
+      "name": "War Sniper",
+      "path": "assets/kenney/voiceover-pack/Male/war_sniper.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_suppressing_fire",
+      "name": "War Suppressing Fire",
+      "path": "assets/kenney/voiceover-pack/Male/war_suppressing_fire.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_target_destroyed",
+      "name": "War Target Destroyed",
+      "path": "assets/kenney/voiceover-pack/Male/war_target_destroyed.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_target_engaged",
+      "name": "War Target Engaged",
+      "path": "assets/kenney/voiceover-pack/Male/war_target_engaged.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_watch_my_back",
+      "name": "War Watch My Back",
+      "path": "assets/kenney/voiceover-pack/Male/war_watch_my_back.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/wrong",
+      "name": "Wrong",
+      "path": "assets/kenney/voiceover-pack/Male/wrong.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/you_lose",
+      "name": "You Lose",
+      "path": "assets/kenney/voiceover-pack/Male/you_lose.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/you_win",
+      "name": "You Win",
+      "path": "assets/kenney/voiceover-pack/Male/you_win.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/1",
+      "name": "1",
+      "path": "assets/kenney/voiceover-pack/Female/1.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/10",
+      "name": "10",
+      "path": "assets/kenney/voiceover-pack/Female/10.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/2",
+      "name": "2",
+      "path": "assets/kenney/voiceover-pack/Female/2.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/3",
+      "name": "3",
+      "path": "assets/kenney/voiceover-pack/Female/3.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/4",
+      "name": "4",
+      "path": "assets/kenney/voiceover-pack/Female/4.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/5",
+      "name": "5",
+      "path": "assets/kenney/voiceover-pack/Female/5.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/6",
+      "name": "6",
+      "path": "assets/kenney/voiceover-pack/Female/6.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/7",
+      "name": "7",
+      "path": "assets/kenney/voiceover-pack/Female/7.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/8",
+      "name": "8",
+      "path": "assets/kenney/voiceover-pack/Female/8.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/9",
+      "name": "9",
+      "path": "assets/kenney/voiceover-pack/Female/9.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/congratulations",
+      "name": "Congratulations",
+      "path": "assets/kenney/voiceover-pack/Female/congratulations.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/correct",
+      "name": "Correct",
+      "path": "assets/kenney/voiceover-pack/Female/correct.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/final_round",
+      "name": "Final Round",
+      "path": "assets/kenney/voiceover-pack/Female/final_round.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/game_over",
+      "name": "Game Over",
+      "path": "assets/kenney/voiceover-pack/Female/game_over.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/go",
+      "name": "Go",
+      "path": "assets/kenney/voiceover-pack/Female/go.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/hurry_up",
+      "name": "Hurry Up",
+      "path": "assets/kenney/voiceover-pack/Female/hurry_up.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/its_a_tie",
+      "name": "Its A Tie",
+      "path": "assets/kenney/voiceover-pack/Female/its_a_tie.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/level",
+      "name": "Level",
+      "path": "assets/kenney/voiceover-pack/Female/level.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/level_up",
+      "name": "Level Up",
+      "path": "assets/kenney/voiceover-pack/Female/level_up.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/mission_completed",
+      "name": "Mission Completed",
+      "path": "assets/kenney/voiceover-pack/Female/mission_completed.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/mission_failed",
+      "name": "Mission Failed",
+      "path": "assets/kenney/voiceover-pack/Female/mission_failed.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/new_highscore",
+      "name": "New Highscore",
+      "path": "assets/kenney/voiceover-pack/Female/new_highscore.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/objective_achieved",
+      "name": "Objective Achieved",
+      "path": "assets/kenney/voiceover-pack/Female/objective_achieved.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/power_up",
+      "name": "Power Up",
+      "path": "assets/kenney/voiceover-pack/Female/power_up.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/ready",
+      "name": "Ready",
+      "path": "assets/kenney/voiceover-pack/Female/ready.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/round",
+      "name": "Round",
+      "path": "assets/kenney/voiceover-pack/Female/round.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/set",
+      "name": "Set",
+      "path": "assets/kenney/voiceover-pack/Female/set.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/time_over",
+      "name": "Time Over",
+      "path": "assets/kenney/voiceover-pack/Female/time_over.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_call_for_backup",
+      "name": "War Call For Backup",
+      "path": "assets/kenney/voiceover-pack/Female/war_call_for_backup.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_cover_me",
+      "name": "War Cover Me",
+      "path": "assets/kenney/voiceover-pack/Female/war_cover_me.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_fire_in_the_hole",
+      "name": "War Fire In The Hole",
+      "path": "assets/kenney/voiceover-pack/Female/war_fire_in_the_hole.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_get_down",
+      "name": "War Get Down",
+      "path": "assets/kenney/voiceover-pack/Female/war_get_down.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_go_go_go",
+      "name": "War Go Go Go",
+      "path": "assets/kenney/voiceover-pack/Female/war_go_go_go.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_hold",
+      "name": "War Hold",
+      "path": "assets/kenney/voiceover-pack/Female/war_hold.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_look_out",
+      "name": "War Look Out",
+      "path": "assets/kenney/voiceover-pack/Female/war_look_out.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_medic",
+      "name": "War Medic",
+      "path": "assets/kenney/voiceover-pack/Female/war_medic.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_reloading",
+      "name": "War Reloading",
+      "path": "assets/kenney/voiceover-pack/Female/war_reloading.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_rpg",
+      "name": "War Rpg",
+      "path": "assets/kenney/voiceover-pack/Female/war_rpg.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_sniper",
+      "name": "War Sniper",
+      "path": "assets/kenney/voiceover-pack/Female/war_sniper.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_supressing_fire",
+      "name": "War Supressing Fire",
+      "path": "assets/kenney/voiceover-pack/Female/war_supressing_fire.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_target_destroyed",
+      "name": "War Target Destroyed",
+      "path": "assets/kenney/voiceover-pack/Female/war_target_destroyed.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_target_engaged",
+      "name": "War Target Engaged",
+      "path": "assets/kenney/voiceover-pack/Female/war_target_engaged.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/war_watch_my_back",
+      "name": "War Watch My Back",
+      "path": "assets/kenney/voiceover-pack/Female/war_watch_my_back.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/wrong",
+      "name": "Wrong",
+      "path": "assets/kenney/voiceover-pack/Female/wrong.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/you_lose",
+      "name": "You Lose",
+      "path": "assets/kenney/voiceover-pack/Female/you_lose.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack/you_win",
+      "name": "You Win",
+      "path": "assets/kenney/voiceover-pack/Female/you_win.ogg",
+      "source": "Kenney Voiceover Pack",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/Preview",
+      "name": "Preview",
+      "path": "assets/kenney/voiceover-pack-fighter/Preview.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/1",
+      "name": "1",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/1.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/10",
+      "name": "10",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/10.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/2",
+      "name": "2",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/2.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/3",
+      "name": "3",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/3.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/4",
+      "name": "4",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/4.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/5",
+      "name": "5",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/5.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/6",
+      "name": "6",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/6.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/7",
+      "name": "7",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/7.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/8",
+      "name": "8",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/8.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/9",
+      "name": "9",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/9.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/arcade_mode",
+      "name": "Arcade Mode",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/arcade_mode.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/battle_mode",
+      "name": "Battle Mode",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/battle_mode.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/begin",
+      "name": "Begin",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/begin.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/championship_mode",
+      "name": "Championship Mode",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/championship_mode.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/choose_your_character",
+      "name": "Choose Your Character",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/choose_your_character.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/combo",
+      "name": "Combo",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/combo.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/combo_breaker",
+      "name": "Combo Breaker",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/combo_breaker.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/deathmatch",
+      "name": "Deathmatch",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/deathmatch.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/fight",
+      "name": "Fight",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/fight.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/final_round",
+      "name": "Final Round",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/final_round.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/flawless_victory",
+      "name": "Flawless Victory",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/flawless_victory.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/game_over",
+      "name": "Game Over",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/game_over.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/it's_a_tie",
+      "name": "It'S A Tie",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/it's_a_tie.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/kill_her",
+      "name": "Kill Her",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/kill_her.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/kill_him",
+      "name": "Kill Him",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/kill_him.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/kill_it",
+      "name": "Kill It",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/kill_it.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/loser",
+      "name": "Loser",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/loser.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/multi_kill",
+      "name": "Multi Kill",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/multi_kill.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/player_1",
+      "name": "Player 1",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/player_1.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/player_2",
+      "name": "Player 2",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/player_2.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/prepare_yourself",
+      "name": "Prepare Yourself",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/prepare_yourself.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/ready",
+      "name": "Ready",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/ready.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/round_1",
+      "name": "Round 1",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/round_1.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/round_2",
+      "name": "Round 2",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/round_2.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/round_3",
+      "name": "Round 3",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/round_3.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/round_4",
+      "name": "Round 4",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/round_4.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/round_5",
+      "name": "Round 5",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/round_5.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/story_mode",
+      "name": "Story Mode",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/story_mode.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/sudden_death",
+      "name": "Sudden Death",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/sudden_death.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/survival_mode",
+      "name": "Survival Mode",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/survival_mode.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/tie",
+      "name": "Tie",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/tie.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/tie_breaker",
+      "name": "Tie Breaker",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/tie_breaker.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/time",
+      "name": "Time",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/time.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/winner",
+      "name": "Winner",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/winner.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/you_lose",
+      "name": "You Lose",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/you_lose.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    },
+    {
+      "id": "kenney-voiceover-pack-fighter/you_win",
+      "name": "You Win",
+      "path": "assets/kenney/voiceover-pack-fighter/Audio/you_win.ogg",
+      "source": "Kenney Voiceover Pack Fighter",
+      "sourceUrl": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "tags": [
+        "sfx",
+        "voice",
+        "kenney",
+        "voiceover-pack-fighter",
+        "audio"
+      ],
+      "fileType": "ogg"
+    }
+  ]
 }
