@@ -12,7 +12,7 @@ Game voiceover and vocal sound effects (callouts, grunts, dialogue)
 
 | Pack | Assets | License | Link |
 |------|--------|---------|------|
-| Kenney Voiceover Pack | 142 | CC0-1.0 | [Link](https://kenney.nl/assets/voiceover-pack) |
+| Kenney Voiceover Pack | 95 | CC0-1.0 | [Link](https://kenney.nl/assets/voiceover-pack) |
 | Kenney Voiceover Pack Fighter | 47 | CC0-1.0 | [Link](https://kenney.nl/assets/voiceover-pack-fighter) |
 
 ## Structure
